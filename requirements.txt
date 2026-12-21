@@ -1,0 +1,6 @@
+streamlit
+networkx
+gitpython
+matplotlib
+python-docx
+reportlab

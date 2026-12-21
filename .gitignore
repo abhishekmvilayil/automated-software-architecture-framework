@@ -1,0 +1,22 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.streamlit/
+repo/
+.idea/
+.vscode/
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Environment variables
+.env
+.env.*
+
+# Scratch files
+scratch/
